@@ -22,7 +22,7 @@ Repositório central de configuração: Glossário Non‑Tech, templates, assets
 &nbsp;&nbsp;<a href="https://github.com/Kat-Ak/HUB-principal-projetos_e_solucoes" target="_blank" title="acessar o HUB principal de projetos"><img src="https://github.com/Kat-Ak/hub-visual/blob/main/presenca-digital/GitHub-logo.png?raw=true" alt="GitHub" height="25"></a> &nbsp;&nbsp; <a href="https://www.linkedin.com/in/katia-akamoto-home-office" target="_blank" title="conectar no LinkedIn"><img src="https://github.com/Kat-Ak/hub-visual/blob/main/presenca-digital/Linkedin-in-logo.png?raw=true" alt="LinkedIn" height="25"></a> &nbsp; <a href="https://web.dio.me/users/katiaakamoto" target="_blank" title="perfil na DIO"><img src="https://github.com/Kat-Ak/hub-visual/blob/main/presenca-digital/Dio-logo.png?raw=true" alt="DIO" height="25"></a>
 
 ```text
-Clareza | Precisão | Organização
+clareza | precisão | organização
 ```
 
 ---
