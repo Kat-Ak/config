@@ -1,3 +1,12 @@
+---
+
+<div align="center">  
+<img height="75"src="https://img.shields.io/static/v1?label=status&message=lifelong%20learning%20%E2%99%BE%EF%B8%8F&color=1E3A5F&labelColor=181717&style=flat-square"/>
+
+---
+
+
+---
 # CONFIG
 
 Repositório central de configuração: Glossário Non‑Tech, templates, assets e orientações para padronizar READMEs e recursos dos meus projetos.
